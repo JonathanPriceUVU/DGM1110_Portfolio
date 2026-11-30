@@ -1,0 +1,288 @@
+/* Portfolio colors and typography */
+:root {
+    --background: #f7f5f1;
+    --ink: #1b1828;
+    --muted: #514b61;
+    --accent: #544080;
+    --lavender: #eae4f4;
+    --rule: #ded8e5;
+    --white: #ffffff;
+    --heading-font: Georgia, 'Times New Roman', serif;
+    --body-font: Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 clamp(1rem, 5vw, 4rem);
+    background: var(--background);
+    color: var(--ink);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+img, video {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
+}
+
+a:focus-visible, audio:focus-visible, video:focus-visible {
+    outline: 3px solid #8071a7;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -10rem;
+    padding: 0.75rem;
+    background: var(--white);
+}
+
+.skip-link:focus {
+    top: 0.5rem;
+    z-index: 10;
+}
+
+/* Header and navigation */
+.site-header, .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem 0;
+}
+
+.site-header {
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 2rem;
+}
+
+.wordmark {
+    color: var(--ink);
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+}
+
+nav a {
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+/* About Me */
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    background: var(--ink);
+    color: var(--white);
+    padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.hero .section-label {
+    color: #d6cae9;
+}
+
+.hero h1 {
+    margin: 0.25rem 0 0.6rem;
+    font-family: var(--heading-font);
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 1.05;
+    font-weight: normal;
+}
+
+.hero h2 {
+    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    margin: 0 0 1rem;
+}
+
+.hero-text > p:last-child {
+    color: #e4dfec;
+    max-width: 45ch;
+    margin: 0;
+}
+
+.portrait {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 0.88;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Shared gallery layout */
+section {
+    scroll-margin-top: 1.5rem;
+}
+
+#gallery, #service {
+    margin-top: 4rem;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0;
+}
+
+.section-title {
+    font-family: var(--heading-font);
+    font-weight: normal;
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0.35rem 0 1.5rem;
+}
+
+.subsection {
+    margin-top: 3.5rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.project {
+    min-width: 0;
+    margin: 0;
+}
+
+.artwork {
+    display: block;
+    overflow: hidden;
+    background: var(--white);
+    aspect-ratio: 4 / 3;
+}
+
+.artwork img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.artwork:hover {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin: 0.8rem 0 0.15rem;
+}
+
+.project p, .audio-card p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Audio and video */
+.audio-card {
+    padding: 1.5rem;
+    background: var(--lavender);
+}
+
+.audio-card h3 {
+    margin-top: 0;
+}
+
+audio {
+    display: block;
+    width: 100%;
+    margin-top: 1.25rem;
+}
+
+video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: var(--ink);
+}
+
+/* Service Learning and footer */
+#service {
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--rule);
+}
+
+.service-description {
+    max-width: 75ch;
+    margin: 0.8rem 0 2rem;
+}
+
+.service-grid .artwork {
+    aspect-ratio: 3 / 4;
+}
+
+.site-footer {
+    margin-top: 3rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 680px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.7rem;
+    }
+
+    .hero, .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero .portrait {
+        max-width: 22rem;
+    }
+
+    #gallery, #service {
+        margin-top: 2.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

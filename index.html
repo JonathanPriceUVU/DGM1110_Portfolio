@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jon Price's portfolio of graphic design, audio, video, motion graphics, and service learning projects.">
+    <title>Jon Price | Digital Media Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+        <a class="wordmark" href="#top">Jon Price</a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About Me</a>
+            <a href="#gallery">Media Gallery</a>
+            <a href="#service">Service Learning</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="about" aria-labelledby="name">
+            <div class="hero-text">
+                <p class="section-label">About Me</p>
+                <h1 id="name">Jon Price</h1>
+                <h2>Design, audio, video and motion</h2>
+                <p>I’m a UVU student exploring how visuals, sound and editing work together. This portfolio brings together my class projects in graphic design, audio production, video editing and motion graphics.</p>
+            </div>
+            <img class="portrait" src="assets/portrait.jpg" alt="Jon Price playing bass guitar in a UVU sweatshirt" width="1440" height="1920">
+        </section>
+
+        <section id="gallery" aria-labelledby="gallery-title">
+            <p class="section-label">Media Gallery</p>
+            <h2 id="gallery-title" class="section-title">Graphic Design</h2>
+            <div class="project-grid">
+                <figure class="project">
+                    <a class="artwork" href="assets/album-cover.jpg">
+                        <img src="assets/album-cover.jpg" alt="Red and black MOLE album cover with angular lettering and a bass guitarist" loading="lazy">
+                    </a>
+                    <figcaption>
+                        <h3>MOLE Album Cover</h3>
+                        <p>Photoshop Creator Challenge</p>
+                    </figcaption>
+                </figure>
+                <figure class="project">
+                    <a class="artwork" href="assets/savage-star-systems.pdf">
+                        <img src="assets/savage-star-systems.png" alt="Savage Star Systems logo concepts and branded T-shirt mockup" loading="lazy">
+                    </a>
+                    <figcaption>
+                        <h3>Savage Star Systems</h3>
+                        <p>Illustrator Creator Challenge</p>
+                    </figcaption>
+                </figure>
+                <figure class="project">
+                    <a class="artwork" href="assets/pixel-art.jpg">
+                        <img src="assets/pixel-art.jpg" alt="Pixel-art face made with blocky colored lines" loading="lazy">
+                    </a>
+                    <figcaption><h3>Pixel Art</h3></figcaption>
+                </figure>
+                <figure class="project">
+                    <a class="artwork" href="assets/vector-art.jpg">
+                        <img src="assets/vector-art.jpg" alt="Black and white geometric composition of overlapping circles, triangles and rectangles" loading="lazy">
+                    </a>
+                    <figcaption><h3>Vector Shape Art</h3></figcaption>
+                </figure>
+            </div>
+            <!-- Add the About Me InDesign Layout here if it becomes available. -->
+
+            <h2 class="section-title subsection">Audio Production</h2>
+            <div class="project-grid">
+                <article class="audio-card">
+                    <h3>Scary Mixdown</h3>
+                    <p>Soundscape · 0:58</p>
+                    <audio controls preload="none" aria-label="Listen to Scary Mixdown">
+                        <source src="assets/soundscape.mp3" type="audio/mpeg">
+                        <a href="assets/soundscape.mp3">Download the audio</a>
+                    </audio>
+                </article>
+                <article class="audio-card">
+                    <h3>OMG Project</h3>
+                    <p>Audio Creator Challenge · 4:02</p>
+                    <audio controls preload="none" aria-label="Listen to OMG Project">
+                        <source src="assets/omg-project.mp3" type="audio/mpeg">
+                        <a href="assets/omg-project.mp3">Download the audio</a>
+                    </audio>
+                </article>
+            </div>
+
+            <h2 class="section-title subsection">Video &amp; Motion</h2>
+            <div class="project-grid">
+                <article class="project">
+                    <video controls preload="none" poster="assets/mashup.jpg" playsinline aria-label="Play 30-Second Mashup">
+                        <source src="assets/mashup.mp4" type="video/mp4">
+                        <a href="assets/mashup.mp4">Download the video</a>
+                    </video>
+                    <h3>30-Second Mashup</h3>
+                    <p>Basic Editing Video · 0:34</p>
+                </article>
+                <article class="project">
+                    <video controls preload="none" poster="assets/corruption.jpg" playsinline aria-label="Play How to Corruption">
+                        <source src="assets/corruption.mp4" type="video/mp4">
+                        <a href="assets/corruption.mp4">Download the video</a>
+                    </video>
+                    <h3>How to “Corruption”</h3>
+                    <p>Video Creator Challenge · 2:17</p>
+                </article>
+                <article class="project">
+                    <video controls preload="none" poster="assets/visualizer.jpg" playsinline aria-label="Play Retro Music Visualizer">
+                        <source src="assets/visualizer.mp4" type="video/mp4">
+                        <a href="assets/visualizer.mp4">Download the video</a>
+                    </video>
+                    <h3>Retro Music Visualizer</h3>
+                    <p>After Effects Final · 2:00</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="service" aria-labelledby="service-title">
+            <h2 class="section-title" id="service-title">Service Learning</h2>
+            <h3>XMission Logo and Mobile Website Redesign</h3>
+            <p class="service-description">For my service learning project, I redesigned the XMission logo and used it in a mobile website mockup. I built the new mark around the X and used light blue, white and black to give it a clear visual identity. The mockup shows the logo in the header of a residential page where customers can check whether fiber is available at their address.</p>
+            <div class="project-grid service-grid">
+                <figure class="project">
+                    <a class="artwork" href="assets/xmission-mobile.png">
+                        <img src="assets/xmission-mobile.png" alt="XMission mobile website mockup showing a redesigned logo and fiber availability checker" loading="lazy">
+                    </a>
+                    <figcaption><h3>Mobile Website Mockup</h3></figcaption>
+                </figure>
+                <figure class="project">
+                    <a class="artwork" href="assets/xmission-brief.pdf">
+                        <img src="assets/xmission-brief.png" alt="XMission logo design brief with vision, audience, typography and color palette" loading="lazy">
+                    </a>
+                    <figcaption>
+                        <h3>XMission Logo Brief</h3>
+                        <p><a href="assets/xmission-brief.pdf">Read the full design brief (PDF)</a></p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Jon Price</p>
+        <a href="#top">Back to top</a>
+    </footer>
+</body>
+</html>
